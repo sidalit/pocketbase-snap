@@ -57,6 +57,7 @@ parts:
     source: https://ganigeorgiev.com/git/pocketbase/pocketbase
     source-type: git
     source-tag: v$SNAPCRAFT_PROJECT_VERSION
+    source-depth: 1
     build-snaps:
       - go/1.27/stable
     build-packages:
