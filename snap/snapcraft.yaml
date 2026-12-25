@@ -8,19 +8,28 @@ description: |
   PocketBase provides a SQLite database, authentication, file storage,
   realtime subscriptions and a web dashboard in one application.
 
-  The service starts on 127.0.0.1:8090. Create the first administrator:
+  **Getting started**
+
+  The service starts after installation on `http://127.0.0.1:8090`. Create the
+  first administrator:
 
      sudo pocketbase superuser create admin@example.com 'your-password'
 
-  Open http://localhost:8090/_/ to manage the application. Data, hooks,
-  migrations and static files are stored under /var/snap/pocketbase/common.
+  Then open `http://127.0.0.1:8090/_/` to manage the application.
 
-  To listen on your network:
+  **Settings**
+
+  To open it to your network, after creating the administrator:
 
      sudo snap set pocketbase address=0.0.0.0:8090
 
-  Use SMTP for email and a reverse proxy for HTTPS. Updates come through
-  snap refresh; the upstream self-update command is not included.
+  Data, hooks, migrations and static files are stored in
+  /var/snap/pocketbase/common. Email needs an SMTP server, which you set in
+  the dashboard.
+
+  **Access**
+
+  PocketBase needs no extra connection. It cannot read your home directory.
 license: MIT
 grade: stable
 confinement: strict
